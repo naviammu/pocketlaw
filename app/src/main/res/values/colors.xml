@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#6750A4</color>
+    <color name="colorOnPrimary">#FFFFFF</color>
+    <color name="colorPrimaryContainer">#EADDFF</color>
+    <color name="colorOnPrimaryContainer">#21005D</color>
+    <color name="colorSecondary">#625B71</color>
+    <color name="colorOnSecondary">#FFFFFF</color>
+    <color name="colorSecondaryContainer">#E8DEF8</color>
+    <color name="colorOnSecondaryContainer">#1D192B</color>
+    <color name="colorBackground">#F5F5F5</color>
+    <color name="colorOnBackground">#1C1B1F</color>
+    <color name="colorSurface">#FFFFFF</color>
+    <color name="colorOnSurface">#1C1B1F</color>
+    <color name="colorError">#B3261E</color>
+    <color name="colorOnError">#FFFFFF</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="card_ripple_color">#1F000000</color>
+    <color name="accent_color">#FF6B35</color>
+
+    <!-- Primary Purple Colors -->
+    <color name="primary">#6B46C1</color>
+    <color name="primary_dark">#553C9A</color>
+    <color name="primary_light">#9F7AEA</color>
+    <color name="primary_variant">#805AD5</color>
+
+    <!-- Secondary Purple Colors -->
+    <color name="secondary">#B794F4</color>
+    <color name="secondary_dark">#9F7AEA</color>
+    <color name="secondary_light">#D6BCFA</color>
+
+    <!-- Neutral Colors for Login/Register (replacing green/purple theme) -->
+    <color name="neutral_primary">#374151</color>
+    <color name="neutral_primary_dark">#1F2937</color>
+    <color name="neutral_primary_light">#6B7280</color>
+    <color name="neutral_secondary">#9CA3AF</color>
+    <color name="neutral_background">#F9FAFB</color>
+    <color name="neutral_surface">#FFFFFF</color>
+    <color name="neutral_border">#D1D5DB</color>
+    <color name="neutral_text_primary">#111827</color>
+    <color name="neutral_text_secondary">#4B5563</color>
+    <color name="neutral_text_hint">#9CA3AF</color>
+
+    <!-- Background Colors -->
+    <color name="background_primary">#FAF5FF</color>
+    <color name="background_secondary">#F7FAFC</color>
+    <color name="background_card">#FFFFFF</color>
+    <color name="background_surface">#FFFFFF</color>
+
+    <!-- Text Colors -->
+    <color name="text_primary">#2D3748</color>
+    <color name="text_secondary">#4A5568</color>
+    <color name="text_hint">#A0AEC0</color>
+    <color name="text_white">#FFFFFF</color>
+    <color name="text_on_primary">#FFFFFF</color>
+
+    <!-- Status Colors -->
+    <color name="success">#48BB78</color>
+    <color name="error">#DC2626</color>
+    <color name="warning">#ED8936</color>
+    <color name="info">#4299E1</color>
+
+    <!-- Border and Divider Colors -->
+    <color name="border_light">#E2E8F0</color>
+    <color name="border_medium">#CBD5E0</color>
+    <color name="divider">#E2E8F0</color>
+
+    <!-- Shadow and Overlay Colors -->
+    <color name="shadow_light">#00000008</color>
+    <color name="shadow_medium">#00000012</color>
+    <color name="overlay_light">#00000020</color>
+
+    <!-- Accent Colors -->
+    <color name="accent_purple">#805AD5</color>
+    <color name="accent_lavender">#B794F4</color>
+    <color name="accent_violet">#9F7AEA</color>
+
+    <!-- Material Design Colors -->
+    <color name="material_primary">#6B46C1</color>
+    <color name="material_primary_variant">#553C9A</color>
+    <color name="material_secondary">#B794F4</color>
+    <color name="material_secondary_variant">#9F7AEA</color>
+    <color name="material_surface">#FFFFFF</color>
+    <color name="material_background">#FAF5FF</color>
+    <color name="material_error">#F56565</color>
+    <color name="material_on_primary">#FFFFFF</color>
+    <color name="material_on_secondary">#2D3748</color>
+    <color name="material_on_surface">#2D3748</color>
+    <color name="material_on_background">#2D3748</color>
+    <color name="material_on_error">#FFFFFF</color>
+    
+    <!-- Additional Colors -->
+    <color name="gray">#6B7280</color>
+</resources>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    
+    <!-- Background Circle -->
+    <path
+        android:fillColor="@color/text_white"
+        android:pathData="M100,100m-80,0a80,80 0,1 1,160 0a80,80 0,1 1,-160 0"/>
+    
+    <!-- Scale Icon -->
+    <path
+        android:fillColor="@color/primary"
+        android:pathData="M100,60L100,140M80,80L120,80M80,120L120,120"/>
+    
+    <!-- Scale Pans -->
+    <path
+        android:fillColor="@color/primary"
+        android:pathData="M60,80A20,20 0,1 1,100 80A20,20 0,1 1,60 80Z"/>
+    
+    <path
+        android:fillColor="@color/primary"
+        android:pathData="M140,120A20,20 0,1 1,100 120A20,20 0,1 1,140 120Z"/>
+    
+    <!-- Text Placeholder -->
+    <path
+        android:fillColor="@color/primary"
+        android:pathData="M70,160L130,160M70,170L130,170"/>
+</vector> 

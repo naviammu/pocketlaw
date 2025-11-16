@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+<!--    <item-->
+<!--        android:id="@+id/nav_law"-->
+<!--        android:icon="@drawable/ic_law"-->
+<!--        android:title="Laws" />-->
+
+    <item
+        android:id="@+id/nav_sos"
+        android:icon="@drawable/ic_sos"
+        android:title="SOS" />
+
+    <item
+        android:id="@+id/nav_legal_advisors"
+        android:icon="@drawable/lawyer"
+        android:title="Legal Advisors List" />
+
+    <item
+        android:id="@+id/nav_profile"
+        android:icon="@drawable/ic_person"
+        android:title="Profile" />
+
+    <item
+        android:id="@+id/nav_chats"
+        android:icon="@drawable/chat"
+        android:title="Chats" />
+
+
+</menu>

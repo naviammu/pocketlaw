@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginVertical="6dp"
+    android:layout_marginHorizontal="12dp"
+    app:cardCornerRadius="16dp"
+    app:cardElevation="6dp"
+    android:background="#d6cadd">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="12dp">
+
+        <!-- User Avatar -->
+        <ImageView
+            android:id="@+id/imgUserAvatar"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:src="@drawable/ic_person"
+            android:contentDescription="User Avatar"
+            android:background="@drawable/circle_background"
+            android:padding="4dp"
+            android:layout_alignParentStart="true"
+            android:layout_centerVertical="true"
+            app:tint="@color/colorPrimary"/>
+
+        <!-- User Name -->
+        <TextView
+            android:id="@+id/textUserName"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="UserXXXX"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="@color/colorOnSurface"
+            android:layout_toEndOf="@id/imgUserAvatar"
+            android:layout_marginStart="12dp"
+            android:layout_alignTop="@id/imgUserAvatar"/>
+
+        <!-- Chat Bubble for Last Message -->
+        <LinearLayout
+            android:id="@+id/lastMessageBubble"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_below="@id/textUserName"
+            android:layout_toEndOf="@id/imgUserAvatar"
+            android:layout_marginStart="12dp"
+            android:layout_marginTop="4dp"
+            android:background="@drawable/bg_chat_bubble"
+            android:padding="8dp">
+
+            <TextView
+                android:id="@+id/textLastMessage"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="This is the last message snippet..."
+                android:textSize="14sp"
+                android:textColor="@color/colorOnSurface"
+                android:maxLines="2"
+                android:ellipsize="end"/>
+
+        </LinearLayout>
+
+        <!-- Timestamp -->
+        <TextView
+            android:id="@+id/textTimestamp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="12:45 PM"
+            android:textSize="12sp"
+            android:textColor="#BDBDBD"
+            android:layout_alignParentEnd="true"
+            android:layout_alignTop="@id/textUserName"/>
+
+    </RelativeLayout>
+
+</androidx.cardview.widget.CardView>
